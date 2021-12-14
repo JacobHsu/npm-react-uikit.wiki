@@ -22,4 +22,5 @@ Logged in as jacobhsu on https://registry.npmjs.org/.
 todo : `@npm-react/uikit` 命名方式 私有包(須付費) 會報錯
 
 > You cannot publish over the previously published versions
-npm publish 推版要記得改版號
+
+npm publish 推版要記得package.json改版號

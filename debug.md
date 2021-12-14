@@ -3,7 +3,9 @@ Cannot find module 'npm-react-uikit' or its corresponding type declarations.ts(2
 
 
 ```
+  "name": "react-pancakeswap-study",
   "dependencies": {
-    "@types/styled-system": "^5.1.10",
-    "styled-system": "^5.1.5"
+    "@types/styled-components": "^5.1.7",
+    "@pancakeswap/uikit": "^0.55.0",
+    "styled-components": "^5.3.0",
 ```

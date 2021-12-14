@@ -19,5 +19,7 @@ Logged in as jacobhsu on https://registry.npmjs.org/.
 這個當你的包名為@your-name/your-package時才會出現，原因是當包名以@your-name開頭時，npm publish會默認發布為私有包，但是 npm 的私有包需要付費，所以需要添加如下參數進行發布:
 `npm publish --access public`
 
-
 todo : `@npm-react/uikit` 命名方式 私有包(須付費) 會報錯
+
+> You cannot publish over the previously published versions
+npm publish 推版要記得改版號

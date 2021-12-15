@@ -1,5 +1,7 @@
 Welcome to the npm-react-uikit wiki!
 
+pancake-toolkit/packages/[pancake-uikit](https://github.com/pancakeswap/pancake-toolkit/tree/master/packages/pancake-uikit)  
+
 `npm adduser`
 Username: jacobhsu
 Password:

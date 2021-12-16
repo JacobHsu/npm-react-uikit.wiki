@@ -1,6 +1,14 @@
 import { ResetCSS } from 'npm-react-uikit'
 Cannot find module 'npm-react-uikit' or its corresponding type declarations.ts(2307)
 
+npm-react-uikit\package.json
+
+```js  
+ "name": "npm-react-uikit",
+ "types": "dist/index.d.ts", //<-ans?
+```
+
+react-pancakeswap-study\package.json  
 
 ```
   "name": "react-pancakeswap-study",

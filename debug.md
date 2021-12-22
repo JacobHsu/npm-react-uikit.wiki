@@ -26,5 +26,30 @@ react-pancakeswap-study\package.json
   "module": "dist/index.esm.js",
   "types": "dist/index.d.ts",
 ```
+rollup生成入口
+
+package.json
+
+```js
+  "build": "rm -rf ./dist && rollup -c && tsc -d --emitDeclarationOnly --declarationDir dist",
+```
+rollup.config.js
+
+```js
+export default {
+  input: "src/index.ts",
+  output: [
+    { file: pkg.main, format: "cjs" },
+    { file: pkg.module, format: "es" },
+  ],
+```
+
+tsconfig.json 解析ts
+
+```js
+"lib": ["dom", "DOM.Iterable", "ESNext"],
+"module": "esnext",
+"moduleResolution": "node",
+```
 
 

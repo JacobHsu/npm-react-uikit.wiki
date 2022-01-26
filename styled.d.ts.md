@@ -1,3 +1,5 @@
+DefaultTheme Type  Error
+
 styled.d.ts
 
 ```js
